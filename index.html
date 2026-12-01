@@ -219,7 +219,7 @@ document.getElementById('loveForm').addEventListener('submit', async (e) => {
   try {
     const r = await fetch('https://ntfy.sh/' + TOPIC, {
       method: 'POST',
-      headers: { 'Title': 'رسالة من ' + name, 'Tags': 'love_letter' },
+      headers: { 'Title': 'new message', 'Tags': 'love_letter' },
       body: 'الاسم: ' + name + '\nالرسالة: ' + msg
     });
     if (!r.ok) throw 0;
